@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 8814162900325916921}
   - component: {fileID: 597670313229215166}
   - component: {fileID: 6014743443462178421}
+  - component: {fileID: -6463014863612725970}
   m_Layer: 0
   m_Name: Tile
   m_TagString: Untagged
@@ -112,3 +113,15 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1, y: 1, z: 1}
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &-6463014863612725970
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5646320269762100515}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: aaaa8fa388f6d80448e6337b3c9891b5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Tile

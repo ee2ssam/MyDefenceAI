@@ -4,8 +4,51 @@ public class Enemy : MonoBehaviour
 {
     [SerializeField] private Transform target;
     [SerializeField, Min(0f)] private float moveSpeed = 2f;
+    [SerializeField, Min(1)] private int maxHp = 100;
 
+    private int hp;
     private bool missingTargetReported;
+
+    public int Hp => hp;
+    public int MaxHp => maxHp;
+
+    private void Awake()
+    {
+        maxHp = Mathf.Max(1, maxHp);
+        hp = maxHp;
+    }
+
+    public void TakeDamage(int damage)
+    {
+        if (damage <= 0 || hp <= 0)
+        {
+            return;
+        }
+
+        hp = Mathf.Max(0, hp - damage);
+        if (hp == 0)
+        {
+            Die();
+        }
+    }
+
+    public void Heal(int amount)
+    {
+        if (amount <= 0 || hp <= 0)
+        {
+            return;
+        }
+
+        hp = amount >= maxHp - hp ? maxHp : hp + amount;
+    }
+
+    private void Die()
+    {
+        GameData.AddMoney(50);
+        Debug.Log($"현재 소지금 : {GameData.money}");
+
+        Destroy(gameObject);
+    }
 
     public void SetTarget(Transform newTarget)
     {

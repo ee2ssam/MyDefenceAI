@@ -138,7 +138,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MachineGunTower
   attackRange: 7
   turretHead: {fileID: 1153148962564366332}
+  firePoint: {fileID: 6023902206565822727}
+  bulletPrefab: {fileID: 6770806415506304615, guid: a2b645ee057ca5b47903c14760aa06d0, type: 3}
   rotationSpeed: 360
+  fireInterval: 1
 --- !u!1 &3299583112566471787
 GameObject:
   m_ObjectHideFlags: 0
